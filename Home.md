@@ -11,3 +11,8 @@ Design
 | 3 | Allow repetition of dated TODO | Allow a dated TODO to repeat [daily, weekly, monthly, yearly] |
 | 4 | Allow daily TODO groups | Capture groups of TODOs that could be done on a day, allowing me to choose which one to do. | 5 | Include daily # of hours worked | Include # of hours worked on a particular daily TODO in the daily groups |
 | 6 | Set weekly and monthly requirements on daily groups | Set a weekly and/or monthly requirement on items within a daily group to manage longer term projects. |
+
+Prototypes
+----------
+### Day View
+![Day View](https://github.com/rhilenova/twisted-todo/blob/master/wiki_images/MainDaily.png)
